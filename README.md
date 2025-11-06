@@ -11,12 +11,12 @@ Automação desenvolvida em Python para inserção de notas dentro do sistema Gi
 ## 🧱 Estrutura do Projeto
 
 - Na pasta `rpa_giss/data` são colocados todos os arquivos que serão lidos pelo Python para que seja feito a inserção dos dados.
-- Na pasta `rpa_giss/docs` estão todos os documentos que eu julguei serem importantes para o projeto.
+- Na pasta `rpa_giss/docs` devem estar todos os documentos importantes para o projeto.
 - Na pasta `rpa_giss/logs` serão alocados todos os logs de execução do RPA.
 
 - Na pasta `rpa_giss/src/bot` estão todos os arquivos importantes para a 
 execução do RPA. Neles estão as configurações das ações do RPA no portal da Giss, manipulação das planilhas e configuração do driver do Google Chrome. 
-- Na pasta `rpa_giss/src/bot/utils` estão os arquivos de logging do RPA. Todas as configurações do Logger da automação estão nele.
+- Na pasta `rpa_giss/src/bot/utils` estão os arquivos de logging do RPA e monitoramento de erros. Todas as configurações do Logger e dos erros estão nele.
 - O arquivo `rpa_giss/main.py` é o orquestrador da execução do RPA, ele que controla a ordem de execução de cada script, classe e função do RPA.
 
 
@@ -34,15 +34,6 @@ execução do RPA. Neles estão as configurações das ações do RPA no portal 
 3. Instale as dependências
     ```bash
     pip install -r requirements.txt
-
-## ✅ Progresso
-- Construindo a automação no site da Giss
-- Modelando os Logs
-- Aguardando confirmação do fluxo desenhado e acesso a plataforma
-- Inserção das notas dentro do sistema
-- Cadastro do fornecedor caso não encontrado na lista
-- Validação de cadastros
-- Implantado e executando em produção ✅
 
 ## 📌 Tecnologias
 - Python 3.12.10
